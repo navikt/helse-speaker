@@ -1,8 +1,8 @@
 [versions]
 # Må følge Kotlin-versjonen som no.nav.sykepenger.kotlin-pluginen bruker
-kotlin = "2.4.21"
-ktor = "3.6.1"
-sykepengerGradlePlugins = "20261029.1945"
+kotlin = "2.5.0"
+ktor = "3.6.2"
+sykepengerGradlePlugins = "20261209.1504"
 
 [libraries]
 ktor-client-cio = { module = "io.ktor:ktor-client-cio", version.ref = "ktor" }
@@ -16,9 +16,9 @@ ktor-server-auth-jwt = { module = "io.ktor:ktor-server-auth-jwt", version.ref = 
 ktor-server-cio = { module = "io.ktor:ktor-server-cio", version.ref = "ktor" }
 ktor-server-core = { module = "io.ktor:ktor-server-core", version.ref = "ktor" }
 
-google-cloud-storage = "com.google.cloud:google-cloud-storage:2.76.0"
+google-cloud-storage = "com.google.cloud:google-cloud-storage:2.79.0"
 kafka-clients = "org.apache.kafka:kafka-clients:4.4.0"
-logback-classic = "ch.qos.logback:logback-classic:1.6.6"
+logback-classic = "ch.qos.logback:logback-classic:1.6.8"
 logstash-logback-encoder = "net.logstash.logback:logstash-logback-encoder:9.0"
 
 [bundles]
